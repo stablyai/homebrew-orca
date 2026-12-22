@@ -17,7 +17,7 @@ brew install --cask stablyai/orca/orca
 
 ## Updates
 
-Orca updates itself in place via its built-in updater. `brew upgrade` is a no-op unless you pass `--greedy`. `brew uninstall --cask orca` still works normally.
+Orca updates itself in place via its built-in updater. Recent Homebrew versions also upgrade `auto_updates` casks during a plain `brew upgrade` when the installed app is older than the version in this tap; set `HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1` to leave updates to Orca. On older Homebrew versions, or with that variable set, `brew upgrade` skips Orca unless you pass `--greedy`. `brew uninstall --cask orca` still works normally.
 
 ## About this repo
 
